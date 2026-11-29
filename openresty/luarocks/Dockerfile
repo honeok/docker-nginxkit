@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: BSD-2-Clause
 # Copyright (c) 2025-2026 honeok <i@honeok.com>
 
-FROM honeok/openresty:1.31.8.1-alpine@sha256:43842e946e6f670355121563be0ad86cac23e09592e1f0ed88efcf5d04f6658e AS dist
+FROM honeok/openresty:1.31.9.1-alpine@sha256:fbabe84d337015d9d882bf3b66e2f5b1d0c6162bfe1a36168591054aa4db97bd AS dist
 
 ARG RESTY_LUAROCKS_VERSION=3.13.0
 
